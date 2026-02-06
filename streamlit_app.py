@@ -17,7 +17,7 @@ if "id_temp" not in st.session_state: st.session_state.id_temp = ""
 if "nome_temp" not in st.session_state: st.session_state.nome_temp = ""
 if "cons_temp" not in st.session_state: st.session_state.cons_temp = "Refrigerado"
 
-st.title("ALVES GESTÃO INTEGRADA 🍱🤖")
+st.title("ELITE FESTIVA GESTÃO INTEGRADA 🍱🤖")
 
 # --- FUNÇÃO DE LEITURA IA ---
 def ler_com_ia(chave_camera):
@@ -238,6 +238,7 @@ with tab_etiquetas:
                 <button style="width:100%; padding:10px; margin-top:10px;" onclick="window.print();">🖨️ Imprimir</button>
             """
             st.components.v1.html(etiqueta_html, height=450)
+
 
 
 

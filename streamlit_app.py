@@ -5,10 +5,10 @@ import base64
 from datetime import datetime, timedelta
 
 # --- CONFIGURAÇÃO ---
-st.set_page_config(page_title="Alves Gestão Total", page_icon="🍱", layout="wide")
+st.set_page_config(page_title="Elite Festiva Gestão", page_icon="🍱", layout="wide")
 
 GOOGLE_API_KEY = "AIzaSyAGjkY5Ynkgm5U6w81W2BpAdhg5fdOeFdU" 
-URL_BASE = "https://restaurante-alves-default-rtdb.firebaseio.com/"
+URL_BASE = "https://ifb-recanto-das-emas-default-rtdb.firebaseio.com/"
 
 # Inicialização de estados
 if "codigo_lido" not in st.session_state: st.session_state.codigo_lido = ""
@@ -238,6 +238,7 @@ with tab_etiquetas:
                 <button style="width:100%; padding:10px; margin-top:10px;" onclick="window.print();">🖨️ Imprimir</button>
             """
             st.components.v1.html(etiqueta_html, height=450)
+
 
 
 
